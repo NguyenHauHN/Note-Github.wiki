@@ -1,0 +1,27 @@
+#  _Tạo project mới_: **git init** tại nơi muốn để git
+#  _Kiểm tra tình trạng của project hiện tại_: **git status**
+#  _Thêm file/forder mới lên git hoặc những file/forder có thay đổi_:  **git add filename**
+    **Chú ý**: nếu muốn add tất cả thì dùng: **git add --all**
+#  _Sau khi add mà chưa commit, file có sự thay đổi, xem sự thay đổi đó bằng lệnh_: **git diff filename**
+    **Chú ý**: đây là sự thay đổi giữa  working directory và staging area
+#  _Commit thay đổi_: **git commit -m "change"**
+#  _Xem các commit trước đó_: **git log**
+    **Chú ý**: 40 ký tự đầu của commit là mã SHA của commit này
+#  _Xem commit đầu tiên_: git show HEAD
+#  _Khi thay đổi file, sau đó lại muốn quay lại trạng thái trước khi sửa đổi, bạn phải quay lại commit gần đây nhất_: git checkout HEAD filename.
+    **Chú ý:** Một lệnh khác cũng có thể quay trở về commit gần nhất: **git reset HEAD filename**. Hai lệnh này dùng cho 1 file riêng
+#  _Quay lại commit bất kỳ_: **git reset <7 ký tự đầu của mã SHA của commit>**
+#  _Xem branch hiện có_: **git branch**
+#  _Tạo branch mới_: **git branch <tên branch>**
+#  _Chuyển đổi branch_: **git checkout <tên branch>**
+   **Chú ý**: tất cả các commit sẽ có ở các branch
+#  _Hợp nhất 2 branch_: **git merge <tên branch>**
+#  **Tình trạng merge conflict xảy ra khi branch muốn merge có commit giống với branch hiện tại, Git không biết branch nào bạn muốn giữ lại. Khi vẫn tiếp tục merge, chúng ta sửa conflict bằng cách nhìn vào file bị conflict, giữ lại version bạn muốn, xóa các dòng 
+          <<<<<<< HEAD
+          master version of line
+          =======
+          fencing version of line
+          >>>>>>> fencing
+   **
+#  _Xóa branch_: **git branch -d <tên branch>** 
+#  
