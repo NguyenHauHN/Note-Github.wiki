@@ -1,3 +1,4 @@
+#  _Trỏ đến đường dẫn nào đó_: **cd <tên thư mục>**
 #  _Tạo project mới_: **git init** tại nơi muốn để git
 #  _Kiểm tra tình trạng của project hiện tại_: **git status**
 #  _Thêm file/forder mới lên git hoặc những file/forder có thay đổi_:  **git add filename**
@@ -24,4 +25,11 @@
           >>>>>>> fencing
    **
 #  _Xóa branch_: **git branch -d <tên branch>** 
-#  
+#  _Clone responsitory_: **git clone <địa chỉ project><nơi để project(local)>
+   **Chú ý**: thường thì dùng chuột phải để chọn nơi lưu trữ
+#  _Xem danh sách các remote ở local_: **git remote -v**
+#  _Khi có sự thay đổi ở 1 branch khác mà trong project local của mình chưa cập nhật thì sẽ copy các thay đổi vào local của mình_: **git fetch**
+   **Chú ý**: lệnh này không merge các branch mà chỉ mang các thay đổi sang project ở local của máy mình
+#  _Tích hợp các commit mới vào local_: **git merge origin/master**
+   **Chú ý**: nếu chỉ fetch thì không thể xem hoặc thay đổi trên origin/master
+#  _Đẩy các thay đổi lên remote_: **git push origin <tên branch>**
