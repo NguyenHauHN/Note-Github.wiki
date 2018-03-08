@@ -33,3 +33,15 @@
 #  _Tích hợp các commit mới vào local_: **git merge origin/master**
    **Chú ý**: nếu chỉ fetch thì không thể xem hoặc thay đổi trên origin/master
 #  _Đẩy các thay đổi lên remote_: **git push origin <tên branch>**
+
+
+
+*Xử lý conflict bằng lệnh rebase*
+# git fetch upstream/develop
+# git rebase upstream/develop
+# bỏ các conflict
+# git add -A
+# git rebase --continue
+# nếu vẫn còn conflict. tiếp tục xử lý, sau đó git add -A
+# git rebase --continue
+# đã hết conflict, vì khi sử dụng git rebase --continue đã tạo ra commit nên chỉ cần push lên: git push origin ten_local_branch -f (vì khi rebase đã tạo một nhánh nên phải -f để push lên)
